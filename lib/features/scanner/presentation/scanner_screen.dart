@@ -85,7 +85,7 @@ class _ScannerScreenState extends State<ScannerScreen> {
                   const Positioned(
                     left: 14,
                     bottom: 14,
-                    child: Text('SIMULATION MODE · V0.1',
+                    child: Text('SIMULATION MODE · V1.0.0',
                         style: TextStyle(
                             color: DoinkColors.textSecondary,
                             fontSize: 9,

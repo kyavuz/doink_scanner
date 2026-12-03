@@ -24,7 +24,7 @@ class SettingsScreen extends StatelessWidget {
           SizedBox(height: 24),
           _SettingRow(title: 'Language', value: 'English'),
           _SettingRow(title: 'Appearance', value: 'Dark'),
-          _SettingRow(title: 'Version', value: '0.1.0'),
+          _SettingRow(title: 'Version', value: '1.0.0'),
           _SettingRow(title: 'Data & privacy', value: 'Local prototype'),
         ],
       );

@@ -1,4 +1,4 @@
-# DOINK Scanner v1.0.5
+# DOINK Scanner v1.0.0
 
 A Flutter Android app for AI-assisted vehicle and architecture identification. DOINK is an independently developed project with original branding and interface.
 

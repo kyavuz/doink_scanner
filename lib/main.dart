@@ -18,7 +18,7 @@ const _muted = Color(0xFFA3A198);
 const _cyan = Color(0xFFD3CBBB);
 const _pink = Color(0xFFE66AA5);
 const _sand = Color(0xFFC9C2B5);
-const _appVersion = '1.0.5';
+const _appVersion = '1.0.0';
 const _sponsorUrl = 'https://github.com/sponsors/kyavuz';
 
 Future<void> main() async {

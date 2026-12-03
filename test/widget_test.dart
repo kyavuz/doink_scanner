@@ -43,12 +43,12 @@ void main() {
     await tester.tap(find.text('SETUP'));
     await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
-      find.text('DOINK  ·  VERSION 1.0.5'),
+      find.text('DOINK  ·  VERSION 1.0.0'),
       300,
       scrollable: find.byType(Scrollable).first,
     );
 
-    expect(find.text('DOINK  ·  VERSION 1.0.5'), findsOneWidget);
+    expect(find.text('DOINK  ·  VERSION 1.0.0'), findsOneWidget);
     expect(
       find.text('Independent vehicle and architecture scanner.'),
       findsOneWidget,

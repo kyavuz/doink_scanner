@@ -1,7 +1,7 @@
 name: doink_vehicle_scanner
 description: DOINK vehicle and architecture scanner for Android.
 publish_to: 'none'
-version: 1.0.5+4
+version: 1.0.0+4
 
 environment:
   sdk: '>=3.6.0 <4.0.0'
